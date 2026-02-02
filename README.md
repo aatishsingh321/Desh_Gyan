@@ -10,4 +10,4 @@ This app helps you search across any nation in the world and get brief informati
 It also contains features such as saving favorite country for later reviewing,searching,dark mode,sorting.
 
 How to download?
-This app can be easily downloaded using the apk given in repositry and giving permissions required and just enjoying its features.
+This app can be easily downloaded using the apk given in repositry and giving permissions required and just enjoying its features. Give ratings also. 
